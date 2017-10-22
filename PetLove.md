@@ -4,7 +4,7 @@ Welcome to the PetLove wiki!
 
 [PetLove Heroku]() (link....)
 
-+ [MVP list](mvp-list)
++ [MVP List](mvp-list)
 + [Schema](schema)
 + [Routes](routes)
 + [Sample State](sample-state)
