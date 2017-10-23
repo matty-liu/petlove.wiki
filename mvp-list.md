@@ -4,10 +4,10 @@ PetLove (okCupid Clone) - MVP
 2. Production README (coming soon)
 3. Hosting on Heroku (coming soon)
 
-4. User Show/Index
-* User can build profile page
-* User can edit profile page
-* User can submit pictures
+4. User Show
+* User can build/edit profile page
+* User can upload pictures
+* Profile will show uploaded picture
 
 5. Personality Question / Answers
 * User can answer questions
