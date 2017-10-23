@@ -69,22 +69,20 @@ Entities: {
 		         receiver_id: 2
 		       }
 		  },
-
-Session: {
-  id: 111,
-  username: 'Current User',
-  profile_url: 'https://cdn.sample.com/users/119',
+	     }
+	}
+Session: { id: 111,
+	   username: 'Current User',
+  	   profile_url: 'https://cdn.sample.com/users/119',
  },
 
-errors: {
-  login: ['invalid information'],
-  auth: ['invalid credentials'],
+errors: { login: ['invalid information'],
+	  auth: ['invalid credentials'],
 },
 
-ui: {
-  loading: true/false,
-  uploadModal: true/false,
-  profileDropdown: true/false,
+ui: { loading: true/false,
+      uploadModal: true/false,
+      profileDropdown: true/false,
 },
 
 ```
