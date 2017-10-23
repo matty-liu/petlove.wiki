@@ -2,7 +2,7 @@ PetLove (okCupid Clone) - Schema
 
 https://docs.google.com/document/d/1vaob1dS1c0oLN5fUeiSNRdqQklHGoWrfEfwaMXo4oKc/edit?usp=sharing
 
-# Users
+Users
 * Username: 		string			required
 * Password Digest:	string			required
 * Session Token:	string			required
