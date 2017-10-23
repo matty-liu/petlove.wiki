@@ -2,7 +2,7 @@ Welcome to the PetLove wiki!
 
 # PetLove Proposal
 
-[PetLove Heroku]() (link....)
+[PetLove Heroku]() (to come soon!)
 
 + [MVP List](mvp-list)
 + [Schema](schema)
