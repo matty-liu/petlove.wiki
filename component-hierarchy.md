@@ -2,9 +2,9 @@ PetLove (okCupid Clone) - Component Hierarchy
 
 General 
 * App
-* NavBar
-* MainPage
-* Footer
+  * NavBar
+  * MainPage
+  * Footer
 
 Session Form 
 * SessionFormContainer
