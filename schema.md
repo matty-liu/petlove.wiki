@@ -15,14 +15,9 @@ Type: |			string	|		required
 Birthday: |		datetime/string |	required
 Profile: |		text |			optional
 Location: |		string |		optional
-
-Preference Questions
-
-Name | Data Type | Details
---- | --- | ---
-* Gender: |		text |			optional
-* Age Range: |		text |			optional
-* Connection: |		text |			optional
+Gender: |		string |		optional
+Age Range: |		int |			optional
+Connection: |		string |		optional
 
 
 Preferences are based on explicit factors, age/location preferences from the user profile and will be used to
@@ -41,8 +36,9 @@ Answers
 
 Name | Data Type | Details
 --- | --- | ---
-Match Answers	|	string	|		optional
-Foreign_key: user_id, question_id
+Match Answer	|	string	|		optional
+user_id | int | required, foreign_key
+question_id | int | required, foreign_key
 
 Will use join table to connect users and answers.
 
@@ -51,8 +47,8 @@ Messages
 
 Name | Data Type | Details
 --- | --- | ---
-Title: |		string	|		required
-Body:	|		text |			required
-Read:	|		boolean |			
-	Foreign_key: sender_id
-	Foreign_key: reciever_id
+Title: |		string	|	required
+Body:	|		text |		required
+Read:	|		boolean |	required		
+sender_id | int | required, foreign_key 
+receiver_id | int | required, foreign_key 
