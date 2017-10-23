@@ -69,7 +69,6 @@ Entities: {
 		         receiver_id: 2
 		       }
 		  },
-	     }
 	}
 Session: { id: 111,
 	   username: 'Current User',
