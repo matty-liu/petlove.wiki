@@ -10,3 +10,6 @@ Welcome to the petlove wiki!
 + [Sample State](sample-state)
 + [Component Hierarchy](component-hierarchy)
 + [Wireframes](wireframes)
+
+# Implementation Timeline
+https://github.com/mattylooloo/petlove/milestones
