@@ -30,13 +30,13 @@ Questions
 Name | Data Type | Details
 --- | --- | ---
 Personality Question |	text	|		optional
-Foreign_key: user_id
+user_id | int | required, foreign_key 
 
 Answers
 
 Name | Data Type | Details
 --- | --- | ---
-Match Answer	|	string	|		optional
+Personality Answer	|	string	|		optional
 user_id | int | required, foreign_key
 question_id | int | required, foreign_key
 
