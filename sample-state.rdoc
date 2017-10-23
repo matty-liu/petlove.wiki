@@ -3,27 +3,70 @@ Sample State
 
 Entities: { 
 	Users: {
-		1: { Id: 1
-		     Username: user1
-      		     ...
+		1: { id: 1
+		     username: user1
+		     password_digest:
+		     session_token:
+		     first_name:
+		     last_name:
+		     type:
+		     birthday:
+		     profile:
+		     location:
+		     gender:
+		     age_range_min:
+		     age_range_max:
+		     connection:
 		   }
-		2: { Id: 2
-	      	     Username: user2
-		     ...
+
+		2: { id: 2
+		     username: user2
+		     password_digest:
+		     session_token:
+		     first_name:
+		     last_name:
+		     type:
+		     birthday:
+		     profile:
+		     location:
+		     gender:
+		     age_range_min:
+		     age_range_max:
+		     connection:
 		   }
 	       }
 
 	Questions: { 
-		     1: { question:
+		     1: { id: 1
+		          question: "Where are you from?"
+		          user_id: 1
+ 		        }
+		     2: { id: 2
+		          question: "How much do you weigh?"
+		          user_id: 1
  		        }
 		   }
 	
-	Answers: {
-		     1: { answer:
-			}
-		 }
 
-	Messages: { 1: { body:
+	Answer: { 
+		     1: { id: 1
+		          answer: "Where are you from?"
+		          question_id: 1
+		          user_id: 1
+ 		        }
+		     2: { id: 2
+		          answer: "How much do you weigh?"
+		          question_id: 2
+		          user_id: 1
+ 		        }
+		   }
+
+	Messages: { 1: { id: 1
+		         title: 1
+		         body: 1
+		         read: false
+		         sender_id: 1
+		         receiver_id: 2
 		       }
 		  }
 
