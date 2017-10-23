@@ -5,8 +5,6 @@ Entities: {
 	Users: {
 		1: { id: 1
 		     username: "user1",
-		     password_digest: "bsaoibd821h89j",
-		     session_token: "2u1nupin1298",
 		     first_name: "Matt",
 		     last_name: "Liu",
 		     type: "",
@@ -21,8 +19,6 @@ Entities: {
 
 		2: { id: 2
 		     username: "user2",
-		     password_digest: "bsaoibd821h89j",
-		     session_token: "2u1nupin1298",
 		     first_name: "Mattina",
 		     last_name: "Liu",
 		     type: "",
