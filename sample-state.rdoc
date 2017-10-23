@@ -4,69 +4,69 @@ Sample State
 Entities: { 
 	Users: {
 		1: { id: 1
-		     username: user1
-		     password_digest:
-		     session_token:
-		     first_name:
-		     last_name:
-		     type:
-		     birthday:
-		     profile:
-		     location:
-		     gender:
-		     age_range_min:
-		     age_range_max:
-		     connection:
+		     username: "user1",
+		     password_digest: "bsaoibd821h89j",
+		     session_token: "2u1nupin1298",
+		     first_name: "Matt",
+		     last_name: "Liu",
+		     type: "",
+		     birthday: 12908,
+		     profile: "asnoidiasd",
+		     location: "MA",
+		     gender: "M",
+		     age_range_min: 21,
+		     age_range_max: 40,
+		     connection: "single",
 		   },
 
 		2: { id: 2
-		     username: user2
-		     password_digest:
-		     session_token:
-		     first_name:
-		     last_name:
-		     type:
-		     birthday:
-		     profile:
-		     location:
-		     gender:
-		     age_range_min:
-		     age_range_max:
-		     connection:
+		     username: "user2",
+		     password_digest: "bsaoibd821h89j",
+		     session_token: "2u1nupin1298",
+		     first_name: "Mattina",
+		     last_name: "Liu",
+		     type: "",
+		     birthday: 12908,
+		     profile: "asnoidiasd",
+		     location: "MA",
+		     gender: "M",
+		     age_range_min: 21,
+		     age_range_max: 40,
+		     connection: "single",
 		   }
 	       },
 
 	Questions: { 
-		     1: { id: 1
-		          question: "Where are you from?"
-		          user_id: 1
- 		        }
-		     2: { id: 2
-		          question: "How much do you weigh?"
-		          user_id: 1
- 		        }
+		     1: { id: 1,
+		          question: "Where are you from?",
+		          user_id: 1,
+ 		        },
+		     2: { id: 2,
+		          question: "How much do you weigh?",
+		          user_id: 1,
+ 		        },
 		   },
 	
 
 	Answer: { 
-		     1: { id: 1
-		          answer: "Somewhere"
-		          question_id: 1
-		          user_id: 1
- 		        }
-		     2: { id: 2
-		          answer: "225lbs"
-		          question_id: 2
-		          user_id: 1
+		     1: { id: 1,
+		          answer: "Somewhere",
+		          question_id: 1,
+		          user_id: 1,
+ 		        },
+		     2: { id: 2,
+		          answer: "225lbs",
+		          question_id: 2,
+		          user_id: 1,
  		        }
 		   },
 
-	Messages: { 1: { id: 1
-		         title: 1
-		         body: 1
-		         read: false
-		         sender_id: 1
-		         receiver_id: 2
+	Messages: { 1: { id: 1,
+		         title: 1,
+		         body: 1,
+		         read: false,
+		         sender_id: 1,
+		         receiver_id: 2,
 		       }
 		  },
 	}
