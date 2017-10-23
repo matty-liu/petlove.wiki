@@ -29,7 +29,7 @@ Questions
 
 Name | Data Type | Details
 --- | --- | ---
-Personality Question |	text	|		optional
+Personality Question |	text	|		required
 user_id | int | required, foreign_key 
 
 Answers
