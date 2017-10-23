@@ -16,7 +16,8 @@ Birthday: |		datetime/string |	required
 Profile: |		text |			optional
 Location: |		string |		optional
 Gender: |		string |		optional
-Age Range: |		int |			optional
+Age Range Min: |		int |			optional
+Age Range Max: |		int |			optional
 Connection: |		string |		optional
 
 
