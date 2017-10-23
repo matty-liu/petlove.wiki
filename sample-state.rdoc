@@ -72,7 +72,7 @@ Entities: {
 	}
 Session: { id: 111,
 	   username: 'Current User',
-  	   profile_url: 'https://cdn.sample.com/users/119',
+  	   profile_url: '',
  },
 
 errors: { login: ['invalid information'],
@@ -81,7 +81,6 @@ errors: { login: ['invalid information'],
 
 ui: { loading: true/false,
       uploadModal: true/false,
-      profileDropdown: true/false,
 },
 
 ```
